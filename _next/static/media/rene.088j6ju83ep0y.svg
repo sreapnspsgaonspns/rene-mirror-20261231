@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <style>svg { color: #103B32 } @media (prefers-color-scheme: dark) { svg { color: #FAF7ED } }</style>
+  <g transform="translate(50 50) scale(.946) rotate(-4) translate(-46.7 -47.9)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 30 Q80 42 89 52 Q87 55 80 57 C80 71 76 80 66 80 C55 80 43 73 36 65 C18 65 16 44 27 45 Q31 45 35 49 M36 65 C37 80 28 88 13 93 M59 93 Q54 87 55 78" fill="none" stroke-width="6.1"/>
+    <path d="M53 44 Q60 50 67 42 M59 63 Q65 68 71 64" fill="none" stroke-width="5.45"/>
+    <path d="M18 69 C9 67 7 59 11 53 C-2 34 15 19 33 21 C47 23 53 5 69 5 C89 5 91 30 76 30 C62 30 62 15 72 17 M33 35 Q48 36 54 24" fill="none" stroke-width="6.08"/>
+    <path d="M34 23Q11 23 6 3Q26 4 34 23ZM32 21Q31 4 49 1Q49 17 32 21Z" fill="currentColor" stroke-width="1.6"/>
+  </g>
+</svg>
